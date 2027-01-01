@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="512" viewBox="0 0 1040 512" font-family="Arial,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="1040" height="512" rx="12" fill="#f6f9fb"/>
+<text x="32" y="39" fill="#142f43" font-size="22" text-anchor="start">新版 PCB    /    元件包络</text>
+<text x="1000" y="39" fill="#486476" font-size="17" text-anchor="end">STEP   ·   mm</text>
+<polygon fill="#d6ebe7" stroke="#15746f" stroke-width="2.4" points="96.00,234.79 131.25,126.98 266.04,126.98 266.15,126.87 266.15,100.00 434.01,100.00 434.01,265.84 414.38,278.24 377.31,278.24 375.59,279.91 375.56,337.96 357.65,454.87 222.58,456.69 222.58,448.50 221.25,443.39 217.60,439.57 212.55,438.02 207.39,439.13 203.42,442.61 201.65,447.58 201.61,448.50 201.61,456.69 187.23,456.69 139.54,415.22 96.00,371.68 96.00,234.79"/>
+<circle cx="117.82" cy="297.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="117.89" cy="342.69" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="118.12" cy="252.53" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="138.57" cy="297.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="138.64" cy="342.69" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="138.87" cy="252.53" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="141.54" cy="138.59" r="4.15" fill="white" stroke="#276a6a"/>
+<circle cx="159.32" cy="297.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="159.39" cy="342.69" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="159.62" cy="252.53" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="162.42" cy="387.44" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="166.44" cy="221.59" r="7.06" fill="white" stroke="#276a6a"/>
+<circle cx="177.49" cy="425.45" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="183.17" cy="387.44" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="198.57" cy="425.45" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="203.92" cy="387.44" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="207.94" cy="221.59" r="7.06" fill="white" stroke="#276a6a"/>
+<circle cx="205.16" cy="342.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="205.18" cy="297.55" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="205.39" cy="252.60" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="225.91" cy="342.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="225.93" cy="297.55" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="226.14" cy="252.60" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="232.84" cy="138.59" r="4.15" fill="white" stroke="#276a6a"/>
+<circle cx="236.52" cy="444.43" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="241.14" cy="205.51" r="3.32" fill="white" stroke="#276a6a"/>
+<circle cx="246.66" cy="342.58" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="246.68" cy="297.55" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="246.89" cy="252.60" r="3.53" fill="white" stroke="#276a6a"/>
+<circle cx="257.60" cy="160.87" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="257.60" cy="139.79" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="257.60" cy="444.43" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="257.74" cy="205.51" r="3.32" fill="white" stroke="#276a6a"/>
+<circle cx="314.53" cy="441.27" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="335.61" cy="441.27" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="348.26" cy="393.83" r="4.57" fill="white" stroke="#276a6a"/>
+<circle cx="348.26" cy="414.91" r="4.57" fill="white" stroke="#276a6a"/>
+<rect x="126.60" y="104.14" width="121.18" height="136.75" fill="#c9d8e6" stroke="#486476" stroke-width="1.3"/>
+<rect x="337.72" y="383.29" width="21.08" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="337.72" y="404.37" width="21.08" height="21.17" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="325.07" y="430.72" width="21.08" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="303.90" y="430.72" width="21.17" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="166.95" y="414.91" width="21.08" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="188.03" y="414.91" width="21.17" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="247.06" y="433.89" width="21.08" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="225.90" y="433.89" width="21.17" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="247.06" y="129.25" width="21.08" height="21.08" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="247.06" y="150.33" width="21.08" height="21.17" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<path d="M96 83 L434 83" fill="none" stroke="#486476" />
+<path d="M96 78 L96 99" fill="none" stroke="#486476" />
+<path d="M434 78 L434 99" fill="none" stroke="#486476" />
+<text x="266" y="76" fill="#142f43" font-size="16" text-anchor="middle">40.72</text>
+<path d="M73 100 L73 457" fill="none" stroke="#486476" />
+<path d="M67 100 L94 100" fill="none" stroke="#486476" />
+<path d="M67 457 L94 457" fill="none" stroke="#486476" />
+<text x="41" y="280" fill="#142f43" font-size="16" text-anchor="middle">42.97</text>
+<text x="510" y="99" fill="#142f43" font-size="20" text-anchor="start">侧视投影    /    同列排针在图中重合</text>
+<rect x="563.19" y="203.00" width="131.40" height="90.00" fill="#c9d8e6" stroke="#486476" stroke-width="1.3"/>
+<rect x="792.10" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="792.10" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="778.39" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="755.44" y="140.00" width="22.95" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="606.93" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="629.79" y="140.00" width="22.95" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="693.80" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="670.85" y="140.00" width="22.95" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="693.80" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="693.80" y="140.00" width="22.86" height="207.00" fill="#ffc497" stroke="#b54b19" stroke-width="1.3"/>
+<rect x="530.00" y="292.00" width="366.50" height="2.00" fill="#087975" stroke="#087975" stroke-width="1.3"/>
+<path d="M900 140 L943 140" fill="none" stroke="#486476" />
+<path d="M900 347 L943 347" fill="none" stroke="#486476" />
+<path d="M935 140 L935 347" fill="none" stroke="#486476" />
+<text x="950" y="247" fill="#b54b19" font-size="18" text-anchor="start">11.50</text>
+<text x="510" y="395" fill="#142f43" font-size="18" text-anchor="start">板面以上约 8.50 mm，板面以下约 3.00 mm。</text>
+<text x="510" y="431" fill="#486476" font-size="17" text-anchor="start">侧视图纵向放大 2 倍，省略低矮元件。</text>
+<text x="510" y="466" fill="#486476" font-size="17" text-anchor="start">实际装配还要给插头和线束留出空间。</text>
+<text x="265" y="490" fill="#486476" font-size="16" text-anchor="middle">俯视    /    橙色为排针包络</text>
+</svg>
